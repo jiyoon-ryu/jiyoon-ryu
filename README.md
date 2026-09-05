@@ -59,12 +59,4 @@
 * Monitoring & Observability
 * Backend systems for data products
 
----
 
-## 📊 GitHub
-
-<div align="center">
-
-![Jiyoon's GitHub stats](https://github-readme-stats.vercel.app/api?username=jiyoon-ryu\&show_icons=true\&hide_border=true)
-
-</div>
