@@ -17,7 +17,7 @@ I enjoy building reliable data pipelines and turning data into useful products.
 
 | Project | Overview | Tech |
 | --- | --- | --- |
-| [Softeer DE Wiki](https://github.com/jiyoon-ryu/softeer_de_wiki) | Data engineering learning records and Road Comfort API project retrospectives, from sensor data processing to performance improvements. | Spark, SQL, AWS |
+| **Road Comfort API (DE 4una)** · [Project notes](https://github.com/jiyoon-ryu/softeer_de_wiki) | HMG Softeer team project: a data pipeline that processes vehicle sensor data and calculates road-segment comfort scores for navigation services. | Spark, SQL, AWS |
 | [Co-Works Reservation System](https://github.com/jiyoon-ryu/co-works_reservation) | A web-based campus space reservation system with time-slot management, duplicate reservation prevention, and email notifications. | JavaScript, Firebase, Google Apps Script |
 | [Hedge Fund Time Series Forecasting](https://github.com/jiyoon-ryu/hedge-fund-time-series-forecasting) | A machine learning project using 5.3M+ time-series samples, feature engineering, and time-based validation. | Python, LightGBM, Pandas |
 
